@@ -1,0 +1,25 @@
+# Build artifacts
+node_modules/
+.next/
+
+# Environment
+.env
+.env.local
+
+# Scaffolded files (regenerated each cold start)
+.npmrc
+app/layout.tsx
+app/globals.css
+app/page.tsx
+package.json
+package-lock.json
+tsconfig.json
+postcss.config.mjs
+next.config.mjs
+next-env.d.ts
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
